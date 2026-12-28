@@ -1,0 +1,22 @@
+# secrets and local config
+.env
+.env.*
+*.local.json
+*.pem
+*.key
+
+# python
+__pycache__/
+*.pyc
+.venv/
+
+# outputs
+out/
+*.log
+.DS_Store
+
+# your own car, scans, screenshots and approvals (never publish these)
+my-scans*/
+approval.json
+*.png
+*.jpg

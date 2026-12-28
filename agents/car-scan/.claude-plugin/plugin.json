@@ -1,0 +1,9 @@
+{
+  "name": "car-scan",
+  "version": "0.1.0",
+  "description": "Read a car with a plug-in scanner, its phone app and Claude: a guided setup, a read-only scan from screenshots or over a guarded phone link, a part test that needs your yes, and a one-page handout for your mechanic that says what is not known.",
+  "author": {
+    "name": "Gino John"
+  },
+  "keywords": ["obd2", "car-diagnostics", "adb", "claude-code-plugin", "approval-gates"]
+}

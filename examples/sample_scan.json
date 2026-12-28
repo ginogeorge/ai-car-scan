@@ -1,0 +1,26 @@
+{
+  "car": "Example car",
+  "date": "2026-01-15",
+  "app": "Example scanner app",
+  "systems": [
+    {"name": "Engine", "answered": true},
+    {"name": "Transmission", "answered": true},
+    {"name": "Climate control", "answered": false}
+  ],
+  "codes": [
+    {"code": "P0128", "system": "Engine", "meaning": "Coolant below thermostat regulating temperature", "status": ["stored"]}
+  ],
+  "freeze_frame": [
+    {"name": "Coolant", "value": "140 F", "source": "screen"},
+    {"name": "Speed", "value": "45 mph", "source": "screen"}
+  ],
+  "readings": [
+    {"name": "Coolant after a long warm-up", "value": "levels off at 158 F", "when": "engine running", "source": "screen"}
+  ],
+  "tests": [
+    {"name": "Cooling fan commanded on", "value": "fan spun and stopped", "when": "key on, engine off", "source": "seen or heard"}
+  ],
+  "possible_causes": ["Low coolant", "Thermostat stuck open", "Coolant temperature sensor reading low"],
+  "not_known": ["Which part is at fault", "Coolant level"],
+  "next_check": "Coolant level, with the engine cold"
+}
